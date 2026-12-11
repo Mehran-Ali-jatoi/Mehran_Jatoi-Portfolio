@@ -1,429 +1,154 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Hamari Kahani</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Pinyon+Script&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&display=swap">
-<style>
-/* Layout: one night-sky column. Hero, cake you can blow out and cut, chat memory wall with mood filters, photo frames, final surprise. */
-:root {
-  --bg: #14091f;
-  --bg-2: #22102f;
-  --rose: #ff6f91;
-  --blush: #ffc7d6;
-  --gold: #f5c76b;
-  --fire: #ff8a5c;
-  --ink: #fdeff3;
-  --muted: #cfaebf;
-  --line: #4a2a5c;
-  --script: 'Pinyon Script', 'Snell Roundhand', cursive;
-  --head: 'Fraunces', Georgia, serif;
-  --body: 'Nunito Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  color-scheme: dark;
+
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Free Developer Tools by Mehran Jatoi | Full Stack Developer</title>
+<meta name="description" content="A growing collection of free web developer tools, utilities and mini AI apps built by Mehran Jatoi — Full Stack Developer. New tools added regularly.">
+<meta name="keywords" content="Mehran Jatoi tools, free developer tools, web utilities, online tools, JavaScript tools, AI tools, Mehran Jatoi">
+<meta name="author" content="Mehran Jatoi">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#0b0e14">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://mehranjatoi.dev/tools.html">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mehranjatoi.dev/tools.html">
+<meta property="og:title" content="Free Developer Tools by Mehran Jatoi">
+<meta property="og:description" content="A growing collection of free web developer tools and mini AI apps built by Mehran Jatoi — Full Stack Developer.">
+<meta property="og:image" content="https://mehranjatoi.dev/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Mehran Jatoi Portfolio">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Developer Tools by Mehran Jatoi">
+<meta name="twitter:description" content="A growing collection of free web developer tools and mini AI apps built by Mehran Jatoi.">
+<meta name="twitter:image" content="https://mehranjatoi.dev/og-image.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://mehranjatoi.dev/tools.html#collectionpage",
+      "url": "https://mehranjatoi.dev/tools.html",
+      "name": "Free Developer Tools by Mehran Jatoi",
+      "description": "A growing collection of free web developer tools, utilities and mini AI apps built by Mehran Jatoi.",
+      "isPartOf": { "@id": "https://mehranjatoi.dev/#website" },
+      "about": { "@id": "https://mehranjatoi.dev/#person" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mehranjatoi.dev/" },
+        { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://mehranjatoi.dev/tools.html" }
+      ]
+    }
+  ]
 }
-* { box-sizing: border-box; }
-html, body { margin: 0; }
-body {
-  background: radial-gradient(ellipse at 50% -10%, #3a1650 0%, var(--bg) 55%) fixed, var(--bg);
-  color: var(--ink);
-  font-family: var(--body);
-  font-size: 17px;
-  line-height: 1.65;
-  padding-left: max(16px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
-  overflow-x: hidden;
-}
-#hearts { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
-main { position: relative; z-index: 1; max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; gap: 4rem; padding-block: 2.5rem 3rem; }
-section { min-width: 0; }
+</script>
+</head>
 
-.hero { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 0.6rem; padding-top: 1.5rem; }
-.eyebrow { font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin: 0; }
-.hb { font-family: var(--script); font-size: clamp(3.4rem, 15vw, 5.6rem); line-height: 1; margin: 0; color: var(--blush); text-wrap: balance; }
-.who-big { font-family: var(--head); font-style: italic; font-weight: 500; font-size: clamp(1.6rem, 7vw, 2.4rem); margin: 0; color: var(--rose); overflow-wrap: anywhere; }
-.msg { min-height: 6.5em; max-width: 34em; margin: 1rem 0 0; text-wrap: pretty; }
-.cursor { display: inline-block; width: 2px; height: 1.1em; background: var(--rose); vertical-align: -0.15em; margin-left: 2px; animation: blink 1s steps(1) infinite; }
-@keyframes blink { 50% { opacity: 0; } }
+<body>
 
-button { font: inherit; cursor: pointer; }
-.btn { background: var(--rose); color: #2a0a17; border: 0; border-radius: 999px; padding: 0.8rem 1.6rem; font-weight: 700; letter-spacing: 0.02em; transition: transform .15s ease, background .15s ease; }
-.btn:hover { background: #ff8aa6; transform: translateY(-1px); }
-.btn.ghost { background: transparent; color: var(--blush); border: 1px solid var(--line); padding: 0.55rem 1.1rem; font-weight: 600; font-size: 0.9rem; }
-.btn.ghost:hover { background: var(--bg-2); transform: none; }
-:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+<nav class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand"><span class="dot"></span> mehran.dev</a>
+    <div class="nav-tabs" id="navTabs">
+      <a href="index.html#about">About</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="tools.html" class="active">Tools</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="index.html#contact" class="btn btn-ghost">Say hi</a>
+      <a href="index.html" class="btn btn-primary">Back to portfolio</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    </button>
+  </div>
+</nav>
 
-h2 { font-family: var(--head); font-weight: 500; font-size: 1.6rem; margin: 0 0 0.4rem; text-wrap: balance; color: var(--blush); }
-.sub { margin: 0 0 1.2rem; color: var(--muted); font-size: 0.97rem; }
-
-/* cake */
-.cake-wrap { display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; }
-.cake-wrap svg { width: min(100%, 360px); height: auto; overflow: visible; }
-.flame { transform-box: fill-box; transform-origin: 50% 100%; animation: flick 0.45s ease-in-out infinite alternate; }
-.flame:nth-child(2) { animation-delay: .12s; } .flame:nth-child(3) { animation-delay: .24s; }
-@keyframes flick { from { transform: scale(1, 1) rotate(-3deg); } to { transform: scale(.9, 1.12) rotate(3deg); } }
-.cake.out .flame { display: none; }
-.smoke { opacity: 0; }
-.cake.out .smoke { animation: smoke 1.8s ease-out forwards; }
-@keyframes smoke { 0% { opacity: .7; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-26px); } }
-.slice { transition: transform .9s cubic-bezier(.2,.8,.2,1); transform-box: fill-box; transform-origin: 0% 100%; }
-.cake.cut .slice { transform: translate(34px, 14px) rotate(9deg); }
-.knife { stroke: var(--blush); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 130; stroke-dashoffset: 130; opacity: 0; }
-.cake.cut .knife { opacity: 1; animation: draw .6s ease forwards; }
-@keyframes draw { to { stroke-dashoffset: 0; } }
-.cake-note { min-height: 1.7em; margin: 0; font-family: var(--head); font-style: italic; color: var(--gold); font-size: 1.15rem; }
-
-/* messages */
-.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.2rem; }
-.chip { background: transparent; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0.35rem 0.95rem; font-size: 0.88rem; font-weight: 600; }
-.chip[aria-pressed="true"] { background: var(--bg-2); color: var(--ink); border-color: var(--rose); }
-.thread { display: flex; flex-direction: column; gap: 0.7rem; }
-.bubble { max-width: 92%; background: linear-gradient(160deg, var(--bg-2), #1b0d29); border: 1px solid var(--line); border-radius: 4px 18px 18px 18px; padding: 0.7rem 1rem 0.8rem; overflow-wrap: anywhere; }
-.bubble[hidden] { display: none; }
-.bubble p { margin: 0; font-size: 1rem; }
-.tag { display: inline-block; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; margin-bottom: 0.15rem; }
-.t-romantic .tag { color: var(--rose); }
-.t-funny .tag { color: var(--gold); }
-.t-gussa .tag { color: var(--fire); }
-.t-gussa { border-color: #6b3646; }
-.t-romantic { border-color: #6b2f58; }
-.chat-foot { margin: 1rem 0 0; font-size: 0.85rem; color: var(--muted); }
-
-/* photos */
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
-.frame { background: #fdeff3; color: #3a1650; padding: 0.55rem 0.55rem 0.4rem; border-radius: 4px; box-shadow: 0 8px 22px rgba(0,0,0,.35); transform: rotate(var(--r, 0deg)); min-width: 0; }
-.frame:nth-child(3n+1) { --r: -2deg; } .frame:nth-child(3n+2) { --r: 1.6deg; } .frame:nth-child(3n) { --r: -.8deg; }
-.frame .pic { aspect-ratio: 4 / 5; width: 100%; max-width: 100%; display: grid; place-items: center; text-align: center; background: repeating-linear-gradient(135deg, #f4d3df 0 10px, #f9e3eb 10px 20px); color: #8d4766; font-size: 0.85rem; padding: 0.5rem; }
-.frame img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
-.frame figcaption { font-family: var(--script); font-size: 1.35rem; text-align: center; padding-top: 0.2rem; }
-
-/* surprise */
-.surprise { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1.2rem; padding: 2rem 1rem; border: 1px dashed var(--line); border-radius: 18px; }
-.final { display: none; font-family: var(--head); font-style: italic; font-size: 1.35rem; line-height: 1.5; color: var(--blush); margin: 0; text-wrap: balance; }
-.final.show { display: block; animation: rise .9s ease both; }
-.sign { font-family: var(--script); font-size: 2.4rem; color: var(--rose); margin: 0; }
-@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-
-.music { position: fixed; right: max(14px, env(safe-area-inset-right, 0px)); top: calc(env(safe-area-inset-top, 0px) + 12px); z-index: 5; }
-.music .btn { background: rgba(34,16,47,.85); backdrop-filter: blur(6px); }
-
-details.setup { border-top: 1px solid var(--line); padding-top: 1.2rem; color: var(--muted); font-size: 0.92rem; }
-details.setup summary { cursor: pointer; color: var(--blush); }
-.setup .row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.8rem; }
-.setup input { flex: 1 1 180px; min-width: 0; background: var(--bg-2); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 0.6rem 0.8rem; font: inherit; }
-.setup p { margin: 0.8rem 0 0; }
-.link-out { display: block; margin-top: 0.7rem; padding: 0.6rem 0.8rem; background: var(--bg-2); border-radius: 10px; word-break: break-all; user-select: all; }
-
-@media (prefers-reduced-motion: reduce) {
-  .cursor, .flame { animation: none; }
-  .final.show, .cake.cut .knife, .cake.out .smoke { animation: none; }
-  .knife { stroke-dashoffset: 0; }
-  .slice { transition: none; }
-}
-</style>
-
-<canvas id="hearts" aria-hidden="true"></canvas>
-
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-inner">
+    <a href="index.html#about">about.js</a>
+    <a href="index.html#skills">skills.js</a>
+    <a href="index.html#experience">experience.js</a>
+    <a href="index.html#projects">projects.js</a>
+    <a href="tools.html">tools.js</a>
+    <a href="index.html#contact">contact.js</a>
+  </div>
+</div>
 
 <main>
-  <section class="hero">
-    <p class="eyebrow">Aaj ka din sirf tumhara hai</p>
-    <h1 class="hb">Happy Birthday</h1>
-    <p class="who-big who">Meri Jaan</p>
-    <p class="msg" id="msg" aria-live="polite"></p>
-  </section>
-
-  <section>
-    <div class="cake-wrap">
-      <div>
-        <h2>Pehle cake kaato</h2>
-        <p class="sub">Pehle candles phoonko, aur dil mein koi wish maang lo.</p>
+  <section class="hero" id="hero" style="min-height:70vh;">
+    <div class="container">
+      <span class="eyebrow">tools</span>
+      <h1 style="font-size:clamp(30px,5vw,50px);">Free Developer Tools<br><span class="accent">— coming soon.</span></h1>
+      <p class="hero-sub">I'm building a collection of free, practical web tools and mini AI-powered utilities here — things developers and everyday users can use directly in the browser, no signup needed. Check back soon, or get in touch if there's a tool you'd like to see built.</p>
+      <div class="hero-actions">
+        <a href="index.html#contact" class="btn btn-primary">Suggest a tool</a>
+        <a href="index.html" class="btn btn-ghost">Back to portfolio</a>
       </div>
-      <div class="cake" id="cake">
-        <svg viewBox="0 0 280 250" role="img" aria-label="Birthday cake with three candles">
-          <defs>
-            <g id="cakeBody">
-              <rect x="30" y="150" width="220" height="62" rx="12" fill="#f4a6bd"/>
-              <rect x="30" y="150" width="220" height="12" rx="6" fill="#fff1f5"/>
-              <path d="M30 156 q14 22 28 0 q14 26 28 0 q14 22 28 0 q14 26 28 0 q14 22 28 0 q14 26 28 0 q14 22 28 0 q14 22 22 0 v-6 h-220z" fill="#fff1f5"/>
-              <rect x="68" y="106" width="144" height="46" rx="10" fill="#ff7b9c"/>
-              <rect x="68" y="106" width="144" height="11" rx="5" fill="#fff1f5"/>
-              <path d="M68 112 q12 18 24 0 q12 22 24 0 q12 18 24 0 q12 22 24 0 q12 18 24 0 q12 22 20 0 v-6 h-140z" fill="#fff1f5"/>
-              <circle cx="100" cy="186" r="5" fill="#f5c76b"/><circle cx="140" cy="192" r="5" fill="#f5c76b"/><circle cx="180" cy="186" r="5" fill="#f5c76b"/>
-              <circle cx="112" cy="136" r="4" fill="#f5c76b"/><circle cx="140" cy="140" r="4" fill="#f5c76b"/><circle cx="168" cy="136" r="4" fill="#f5c76b"/>
-              <rect x="108" y="78" width="7" height="30" rx="2" fill="#8fd3f4"/>
-              <rect x="136.5" y="74" width="7" height="34" rx="2" fill="#f5c76b"/>
-              <rect x="165" y="78" width="7" height="30" rx="2" fill="#b8f0b0"/>
-            </g>
-            <clipPath id="clipL"><rect x="-20" y="0" width="215" height="250"/></clipPath>
-            <clipPath id="clipR"><rect x="195" y="0" width="150" height="250"/></clipPath>
-          </defs>
-          <ellipse cx="140" cy="216" rx="124" ry="12" fill="#3a1650"/>
-          <ellipse cx="140" cy="214" rx="124" ry="11" fill="#fdeff3" opacity=".9"/>
-          <rect x="195" y="150" width="55" height="62" fill="#fbdcae"/>
-          <rect x="195" y="106" width="17" height="44" fill="#fbdcae"/>
-          <use href="#cakeBody" clip-path="url(#clipL)"/>
-          <use href="#cakeBody" clip-path="url(#clipR)" class="slice"/>
-          <g class="flames">
-            <path class="flame" d="M111.5 58 c-6 8-4 16 0 18 c4-2 6-10 0-18z" fill="#ffb347"/>
-            <path class="flame" d="M140 54 c-6 8-4 16 0 18 c4-2 6-10 0-18z" fill="#ffb347"/>
-            <path class="flame" d="M168.5 58 c-6 8-4 16 0 18 c4-2 6-10 0-18z" fill="#ffb347"/>
-          </g>
-          <g class="smoke" fill="none" stroke="#cfaebf" stroke-width="2" stroke-linecap="round">
-            <path d="M111 70 q-5-8 0-16"/><path d="M140 66 q-5-8 0-16"/><path d="M169 70 q-5-8 0-16"/>
-          </g>
-          <line class="knife" x1="195" y1="70" x2="195" y2="205"/>
-        </svg>
-      </div>
-    
-      <p class="cake-note" id="cakeNote" aria-live="polite"></p>
     </div>
   </section>
-
-  <section>
-    <h2>Hamari baatein</h2>
-    <p class="sub">Wo messages jo mujhe kabhi hansate hain, kabhi rulate hain, aur hamesha tumhare paas le aate hain.</p>
-    <div class="chips" role="group" aria-label="Messages filter">
-      <button class="chip" type="button" data-f="all" aria-pressed="true">Sab</button>
-      <button class="chip" type="button" data-f="romantic" aria-pressed="false">Romantic</button>
-      <button class="chip" type="button" data-f="funny" aria-pressed="false">Funny</button>
-      <button class="chip" type="button" data-f="gussa" aria-pressed="false">Gussa</button>
-    </div>
-    <div class="thread" id="thread"></div>
-    <p class="chat-foot">Ye messages 27 November 2026 ki shaam ki baatein hain.</p>
-  </section>
-
-  <section>
-    <h2>Hamari yaadein</h2>
-    <p class="sub">Har photo ke peeche ek chhoti si kahani hai.</p>
-    <div class="grid" id="photos"></div>
-  </section>
-
-
-
- 
 </main>
 
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> Mehran Jatoi. Built with HTML, CSS &amp; JavaScript.</p>
+    <div class="footer-social">
+      <a href="https://github.com/Mehran-Ali-jatoi/" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3 0 6-2 6-5.5.1-1.3-.4-2.6-1.3-3.6.4-1.2.4-2.6 0-3.9 0 0-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.4 0C6.5 2.8 5.4 3.1 5.4 3.1c-.4 1.3-.4 2.7 0 3.9-.9 1-1.4 2.3-1.3 3.6 0 3.5 3 5.5 6 5.5-.4.4-.7 1-.9 1.6-.2.6-.2 1.3 0 1.9V21"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/mehran-ali-498251320/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+      <a href="mailto:mehranjatoi44@gmail.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
 <script>
-(function () {
-  var DEFAULT = 'Meri Jaan';
-  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* ---------- content ---------- */
-  var MESSAGES = [
-    ['romantic', 'Mari Jan m ap ka satuts dhkti hu yr lkn m bt nh kr paaa rh h mujh maalal h is bt kaa'],
-    ['romantic', 'Maf krnaa m ap ko itni takleef dayi hu itnaa pershan krti hu'],
-    ['romantic', 'ap mara intezar krty hu ap Mary lye satuts lagty hu mujh acha lagta h lkn asy sad satuts nh lgayaa kro plzzz'],
-    ['romantic', 'zubi apnaa khyal rhkaa kro bhot saraaa Mary lyee plz apny ap ko buraa mat khaa kro Mary lyee bhot khassa hu'],
-    ['romantic', 'Tum pgl tumhy nh ptaa m kasaaa feel krti hu'],
-    ['romantic', 'yr lovee youuu so much or yannnnnnn miisss youuu so much'],
-    ['funny', 'aj ka ap ka satuts mari bhen ny dhkaa taa mujh kha Kon h yah m ny ap ka num Fatima KY nam sy save kyahua h m ny khaa mari friend h yr\u{1F926}\u{1F3FC}‍♀️\u{1FAC2}\u{1FAC0}\u{1F917}\u{1F917}\u{1F917}\u{1F917}\u{1F979}\u{1F979}'],
-    ['romantic', 'Uuummmhhhaaa uuummmhhhaa ummmhhhaaa\u{1F92D}\u{1F48B}\u{1FAC2}'],
-    ['funny', 'Pyary lag rhy hu gussa m \u{1F602}'],
-    ['funny', 'Mari ankho m dhko'],
-    ['funny', '\u{1F440}\u{1FAEA} asy bilku'],
-    ['funny', 'Chndaa'],
-    ['funny', 'Yah sub Kya h chndaa'],
-    ['gussa', 'Allah ki kasm yr tum apna khyal nh rhity'],
-    ['gussa', 'Yrrrrrrrrrrrrrr zybiiiii'],
-    ['gussa', 'Lkn ab such m gusa aa rha h'],
-    ['gussa', 'Yr such m aorrymujh nh pta taa ap serious ty'],
-    ['gussa', 'Har chiz Maya kr di h m ny jab b ap khushhoty hu dosry din Kuch asa ho jatah KY khush hony sy ,zyda rona lag jata h'],
-    ['funny', 'M abi rona shoro kr do gi']
-  ];
-  var LABEL = { romantic: 'Romantic', funny: 'Funny', gussa: 'Gussa' };
-  var CAPTIONS = ['Hamari pehli yaad', 'Teri muskurahat', 'Wo khaas din', 'Sirf hum', 'Mera favourite pal', 'Hamesha aise hi'];
-
-  var thread = document.getElementById('thread');
-  MESSAGES.forEach(function (m) {
-    var b = document.createElement('div');
-    b.className = 'bubble t-' + m[0]; b.dataset.k = m[0];
-    var t = document.createElement('span'); t.className = 'tag'; t.textContent = LABEL[m[0]];
-    var p = document.createElement('p'); p.textContent = m[1];
-    b.appendChild(t); b.appendChild(p); thread.appendChild(b);
-  });
-  document.querySelectorAll('.chip').forEach(function (c) {
-    c.addEventListener('click', function () {
-      document.querySelectorAll('.chip').forEach(function (x) { x.setAttribute('aria-pressed', String(x === c)); });
-      var f = c.dataset.f;
-      thread.querySelectorAll('.bubble').forEach(function (b) { b.hidden = !(f === 'all' || b.dataset.k === f); });
-    });
+document.addEventListener('DOMContentLoaded', function(){
+  var nav = document.getElementById('siteNav');
+  window.addEventListener('scroll', function(){
+    nav.classList.toggle('scrolled', window.scrollY > 20);
   });
 
- var photos = document.getElementById('photos');
+  var toggle = document.getElementById('navToggle');
+  var mobileMenu = document.getElementById('mobileMenu');
+  toggle.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+    document.body.classList.toggle('no-scroll', open);
+  });
 
-CAPTIONS.forEach(function (cap, index) {
-  var fig = document.createElement('figure');
-  fig.className = 'frame';
-  fig.style.margin = '0';
-
-  var pic = document.createElement('div');
-  pic.className = 'pic';
-
-  var img = document.createElement('img');
-  img.src = (index + 1) + '.jpeg';
-  img.alt = cap;
-
-  var fc = document.createElement('figcaption');
-  fc.textContent = cap;
-
-  pic.appendChild(img);
-  fig.appendChild(pic);
-  fig.appendChild(fc);
-  photos.appendChild(fig);
+  document.getElementById('year').textContent = new Date().getFullYear();
 });
-
-  /* ---------- name ---------- */
-  function nameFromHash() {
-    try { return decodeURIComponent((location.hash || '').slice(1)).replace(/-/g, ' ').trim(); } catch (e) { return ''; }
-  }
-  var herName = nameFromHash() || DEFAULT;
-  var typed = null, msgEl = document.getElementById('msg');
-  function applyName() { document.querySelectorAll('.who').forEach(function (el) { el.textContent = herName; }); }
-  function messageText() {
-    return herName + ', aaj ka din bohat khaas hai. Ye page maine sirf tumhare liye banaya hai: pehle cake kaato, phir hamari baatein aur yaadein dekho. Dil se, tumhare liye.';
-  }
-  function typeMessage() {
-    clearTimeout(typed);
-    var text = messageText();
-    if (reduce) { msgEl.textContent = text; return; }
-    msgEl.textContent = '';
-    var i = 0, cur = document.createElement('span'); cur.className = 'cursor'; msgEl.appendChild(cur);
-    (function step() {
-      if (i >= text.length) { cur.remove(); return; }
-      cur.insertAdjacentText('beforebegin', text.charAt(i++));
-      typed = setTimeout(step, 30);
-    })();
-  }
-  msgEl.textContent = messageText(); applyName(); setTimeout(typeMessage, 400);
-
-  var nameInput = document.getElementById('nameInput'), linkOut = document.getElementById('linkOut');
-  function showLink() { try { linkOut.textContent = location.href; } catch (e) {} }
-  document.getElementById('applyBtn').addEventListener('click', function () {
-    var v = nameInput.value.trim(); if (!v) return;
-    herName = v;
-    var slug = v.replace(/\s+/g, '-').replace(/[^A-Za-z0-9-]/g, '');
-    if (slug) { try { location.hash = slug; } catch (e) {} }
-    applyName(); typeMessage(); showLink();
-  });
-  document.getElementById('copyBtn').addEventListener('click', function () {
-    var btn = this, url = location.href;
-    function done(t) { btn.textContent = t; setTimeout(function () { btn.textContent = 'Link copy karo'; }, 1800); }
-    function sel() { var r = document.createRange(); r.selectNodeContents(linkOut); var s = getSelection(); s.removeAllRanges(); s.addRange(r); done('Link select ho gaya'); }
-    try { navigator.clipboard.writeText(url).then(function () { done('Copy ho gaya'); }, sel); } catch (e) { sel(); }
-  });
-  showLink();
-  if (nameFromHash()) nameInput.value = herName;
-  addEventListener('hashchange', function () { herName = nameFromHash() || DEFAULT; applyName(); typeMessage(); showLink(); });
-
-  /* ---------- hearts ---------- */
-  var cv = document.getElementById('hearts'), cx = cv.getContext('2d');
-  var W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2), parts = [], running = false;
-  var COLORS = ['#ff6f91', '#ffc7d6', '#f5c76b', '#e84a78'];
-  function resize() { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0); }
-  function heart(x, y, s) {
-    cx.beginPath(); cx.moveTo(x, y + s * 0.35);
-    cx.bezierCurveTo(x - s, y - s * 0.4, x - s * 0.6, y - s * 1.1, x, y - s * 0.5);
-    cx.bezierCurveTo(x + s * 0.6, y - s * 1.1, x + s, y - s * 0.4, x, y + s * 0.35);
-    cx.closePath(); cx.fill();
-  }
-  function ambient() {
-    return { x: Math.random() * W, y: H + Math.random() * H * 0.4, s: 5 + Math.random() * 11, vy: -(0.25 + Math.random() * 0.55), vx: 0,
-      sw: Math.random() * 6, a: 0.12 + Math.random() * 0.28, c: COLORS[(Math.random() * 4) | 0], burst: false, life: 1 };
-  }
-  function burst(n, ox, oy) {
-    for (var i = 0; i < n; i++) {
-      var ang = Math.random() * Math.PI * 2, sp = 2 + Math.random() * 6;
-      parts.push({ x: ox, y: oy, s: 6 + Math.random() * 10, vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp - 2, sw: 0, a: 0.95, c: COLORS[(Math.random() * 4) | 0], burst: true, life: 1 });
-    }
-    if (!running && !reduce) { running = true; requestAnimationFrame(frame); }
-  }
-  resize(); addEventListener('resize', resize);
-  for (var k = 0; k < (reduce ? 10 : 34); k++) { var q = ambient(); q.y = Math.random() * H; parts.push(q); }
-  function frame(t) {
-    cx.clearRect(0, 0, W, H);
-    for (var i = parts.length - 1; i >= 0; i--) {
-      var p = parts[i];
-      if (p.burst) { p.vy += 0.12; p.vx *= 0.985; p.life -= 0.009; p.x += p.vx; p.y += p.vy; if (p.life <= 0) { parts.splice(i, 1); continue; } }
-      else { p.y += p.vy; p.x += Math.sin(t / 1400 + p.sw) * 0.35; if (p.y < -30) { parts[i] = ambient(); continue; } }
-      cx.globalAlpha = p.a * (p.burst ? Math.max(p.life, 0) : 1); cx.fillStyle = p.c; heart(p.x, p.y, p.s);
-    }
-    cx.globalAlpha = 1;
-    if (!reduce) requestAnimationFrame(frame); else running = false;
-  }
-  if (reduce) frame(0); else { running = true; requestAnimationFrame(frame); }
-  addEventListener('pointerdown', function (e) {
-    if (e.target.closest && e.target.closest('input,details,button')) return;
-    burst(10, e.clientX, e.clientY);
-  });
-
-  /* ---------- cake ---------- */
-  var cake = document.getElementById('cake'), cakeBtn = document.getElementById('cakeBtn'), cakeNote = document.getElementById('cakeNote');
-  var stage = 0;
-  cakeBtn.addEventListener('click', function () {
-    var r = cake.getBoundingClientRect();
-    if (stage === 0) {
-      cake.classList.add('out'); stage = 1;
-      cakeBtn.textContent = 'Cake kaato';
-      cakeNote.textContent = 'Wish maang li? Ab cake kaatne ki baari.';
-      burst(30, r.left + r.width / 2, r.top + r.height * 0.3);
-    } else if (stage === 1) {
-      cake.classList.add('cut'); stage = 2;
-      cakeBtn.textContent = 'Phir se jalao';
-      cakeNote.textContent = 'Pehla tukra tumhare liye. Happy Birthday!';
-      burst(reduce ? 12 : 70, r.left + r.width / 2, r.top + r.height * 0.5);
-    } else {
-      cake.classList.remove('out', 'cut'); stage = 0;
-      cakeBtn.textContent = 'Candles phoonko'; cakeNote.textContent = '';
-    }
-  });
-
-  /* ---------- surprise ---------- */
-  document.getElementById('surpriseBtn').addEventListener('click', function () {
-    document.getElementById('final').classList.add('show');
-    document.getElementById('sign').hidden = false;
-    this.textContent = 'Phir se dekho';
-    var r = this.getBoundingClientRect();
-    burst(reduce ? 16 : 90, r.left + r.width / 2, r.top + r.height / 2);
-  });
-
-  /* ---------- music box ---------- */
-  var SEQ = [
-    [262,.75],[262,.25],[294,1],[262,1],[349,1],[330,2],
-    [262,.75],[262,.25],[294,1],[262,1],[392,1],[349,2],
-    [262,.75],[262,.25],[523,1],[440,1],[349,1],[330,1],[294,1],
-    [466,.75],[466,.25],[440,1],[349,1],[392,1],[349,2]
-  ];
-  var ctx = null, playing = false, loopTimer = null, BEAT = 0.55;
-  var mbtn = document.getElementById('musicBtn');
-  function playOnce() {
-    var t = ctx.currentTime + 0.1;
-    SEQ.forEach(function (n) {
-      var o = ctx.createOscillator(), g = ctx.createGain();
-      o.type = 'triangle'; o.frequency.value = n[0];
-      g.gain.setValueAtTime(0.0001, t);
-      g.gain.exponentialRampToValueAtTime(0.22, t + 0.02);
-      g.gain.exponentialRampToValueAtTime(0.0001, t + n[1] * BEAT * 1.6);
-      o.connect(g); g.connect(ctx.destination);
-      o.start(t); o.stop(t + n[1] * BEAT * 1.7);
-      t += n[1] * BEAT;
-    });
-    return (t - ctx.currentTime) * 1000 + 1200;
-  }
-  function loop() { if (!playing) return; loopTimer = setTimeout(loop, playOnce()); }
-  mbtn.addEventListener('click', function () {
-    if (!playing) {
-      try { ctx = new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state === 'suspended') ctx.resume(); }
-      catch (e) { mbtn.textContent = 'Music nahi chal saka'; return; }
-      playing = true; loop();
-    } else {
-      playing = false; clearTimeout(loopTimer);
-      try { ctx.close(); } catch (e) {} ctx = null;
-    }
-    mbtn.setAttribute('aria-pressed', String(playing));
-    mbtn.textContent = playing ? 'Music band karo' : 'Music chalao';
-  });
-})();
 </script>
 
-</body></html>
-
-
-
+</body>
+</html>
